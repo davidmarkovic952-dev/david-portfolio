@@ -14,4 +14,4 @@ Live: https://davidmarkovic952-dev.github.io/david-portfolio/
 | [CVBoost](https://github.com/davidmarkovic952-dev/cvboost) | Secure LLM integration (server-side key, validated JSON, escaping) |
 | [Rentora](https://github.com/davidmarkovic952-dev/rentora) · [NEXUS](https://github.com/davidmarkovic952-dev/nexus) · [Zaposlenik.AI](https://github.com/davidmarkovic952-dev/zaposlenik_ai) | Smaller TypeScript front-end projects |
 
-Single self-contained HTML page with a terminal-style entry, scroll animations and project details.
+Built with React 19 + TypeScript + Vite: terminal-style entry, canvas scroll animations and project details. `npm install && npm run dev` to run locally; CI deploys `main` to GitHub Pages.
